@@ -1,5 +1,5 @@
 # 💫 About Me:
-What I’ve Built & Deployed:<br>• KisanMitra: AI-powered agricultural portal designed for real-world usability.<br>• Waste Intelligence Suite: End-to-end route optimization and machine learning classification system.<br><br>Industry Experience (5 Virtual Internships):<br>Completed data analytics, AI, and sustainability internships across Edunet Foundation (in collaboration with IBM SkillsBuild, VOIS, and Vodafone Foundation), BharatCares, and 1M1B, working on exploratory data analysis, predictive modeling, and interactive dashboards.<br>• Honors & Certifications: Microsoft Certified: Power BI Data Analyst Associate | Aspire Leaders ’26
+What I’ve Built & Deployed:<br>• KisanMitra: AI-powered agricultural portal designed for real-world usability.<br>• Waste Intelligence Suite: End-to-end route optimization and machine learning classification system.<br><br>Industry Experience (5 Virtual Internships):<br>Completed data analytics, AI, and sustainability internships across Edunet Foundation (in collaboration with IBM SkillsBuild, VOIS, and Vodafone Foundation), BharatCares, and 1M1B, working on exploratory data analysis, predictive modeling, and interactive dashboards.<br><br>Honors & Certifications: Microsoft Certified: Power BI Data Analyst Associate
 
 
 ## 🌐 Socials:
